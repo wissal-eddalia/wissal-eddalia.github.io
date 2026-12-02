@@ -21,15 +21,22 @@ const PROJ_TR = {
 //  fr:"Contrôleur de feux par RL profond pour un carrefour à quatre branches sous SUMO (état à 38 dimensions). Comparaison de DQN, PPO et A2C : PPO réduit le temps d’attente moyen de 80,4 % et la file d’attente de 59,6 %.",
 //  ar:"متحكّم لإشارات المرور بالتعلّم المعزَّز العميق لتقاطع رباعي في SUMO (حالة من 38 بُعدًا). قارنتُ DQN وPPO وA2C، وخفّض PPO متوسط زمن الانتظار بنسبة 80.4% وطول الطابور بنسبة 59.6%."  
 },
-"ACIETS: Algerian Carbon Intelligence & Emissions Tracking":{
- fr:"Plateforme nationale de suivi des GES : base de 11 tables, 5 microservices, plus de 25 composants React/Mapbox, fine-tuning de STARCOP, détection d’anomalies et prévisions multi-horizons.",
- ar:"منصة وطنية لرصد غازات الدفيئة: قاعدة بيانات من 11 جدولًا، و5 خدمات مصغّرة، وأكثر من 25 مكوّن React/Mapbox، وضبط دقيق لنموذج STARCOP، وكشف الشذوذ، وتنبؤات متعددة الآفاق."},
+ "ACIETS: Algerian Carbon Intelligence & Emissions Tracking":{
+//  fr:"Plateforme nationale de suivi des GES : base de 11 tables, 5 microservices, plus de 25 composants React/Mapbox, fine-tuning de STARCOP, détection d’anomalies et prévisions multi-horizons.",
+//  ar:"منصة وطنية لرصد غازات الدفيئة: قاعدة بيانات من 11 جدولًا، و5 خدمات مصغّرة، وأكثر من 25 مكوّن React/Mapbox، وضبط دقيق لنموذج STARCOP، وكشف الشذوذ، وتنبؤات متعددة الآفاق."//
+ },
 "Research Production Analysis System":{
- fr:"Plateforme d’analyse de l’impact scientifique basée sur les LLM. SPECTER2 affiné sur 1,4 M d’articles et définition d’un indice d’impact relatif qui normalise les citations par groupe de pairs pour corriger le biais de l’indice h.",
- ar:"منصة لتحليل الأثر العلمي مدعومة بنماذج اللغة. ضبطتُ SPECTER2 على 1.4 مليون ورقة، وابتكرتُ مؤشر الأثر النسبي الذي يطبّع الاستشهادات داخل مجموعات الأقران لتقليل انحياز مؤشر h بين المجالات."},
+//  fr:"Plateforme d’analyse de l’impact scientifique basée sur les LLM. SPECTER2 affiné sur 1,4 M d’articles et définition d’un indice d’impact relatif qui normalise les citations par groupe de pairs pour corriger le biais de l’indice h.",
+//  ar:"منصة لتحليل الأثر العلمي مدعومة بنماذج اللغة. ضبطتُ SPECTER2 على 1.4 مليون ورقة، وابتكرتُ مؤشر الأثر النسبي الذي يطبّع الاستشهادات داخل مجموعات الأقران لتقليل انحياز مؤشر h بين المجالات."
+
+
+},
 "ML & Data Analysis":{
- fr:"Classification et régression (prix de voitures, images), analyse SARIMA de la production américaine de gaz naturel (1973–2024) et classification des stades du sommeil par EEG avec 57 variables et SVM.",
- ar:"تصنيف وانحدار لأسعار السيارات والصور، وتحليل سلاسل زمنية بنموذج SARIMA لإنتاج الغاز الطبيعي الأمريكي (1973–2024)، وتصنيف مراحل النوم من إشارات EEG باستخدام 57 خاصية ونماذج SVM."},
+//  fr:"Classification et régression (prix de voitures, images), analyse SARIMA de la production américaine de gaz naturel (1973–2024) et classification des stades du sommeil par EEG avec 57 variables et SVM.",
+//  ar:"تصنيف وانحدار لأسعار السيارات والصور، وتحليل سلاسل زمنية بنموذج SARIMA لإنتاج الغاز الطبيعي الأمريكي (1973–2024)، وتصنيف مراحل النوم من إشارات EEG باستخدام 57 خاصية ونماذج SVM."
+
+
+},
 "Cybersecurity Educational Tools":{
  fr:"Un gestionnaire de dépenses avec simulation de rançongiciel pour la sensibilisation, et un vérificateur de solidité des mots de passe.",
  ar:"تطبيق لتتبّع المصروفات مع محاكاة لبرمجية فدية بغرض التوعية، وأداة لفحص قوة كلمات المرور."},

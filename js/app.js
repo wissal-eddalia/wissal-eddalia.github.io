@@ -59,7 +59,14 @@ function renderAll(){
 `).join("");
   drawProjects();
   $("#certs").innerHTML=CERTS.map(c=>`<div class="cert"><h3>${esc(tr(c.name))}</h3><span>${esc(tr(c.issuer))} · ${esc(tr(c.date))}</span>${c.link?`<div><a href="${c.link}">${T("viewCred")}</a></div>`:""}</div>`).join("");
-  $("#skills").innerHTML=Object.entries(SKILLS).map(([k,v],i)=>`<div class="sk"><strong>${esc(T("skcat"+i)||k)}</strong><div class="pills">${v.map(x=>`<span class="pill">${esc(x)}</span>`).join("")}</div></div>`).join("");
+  $("#skills").innerHTML = Object.entries(SKILLS).map(([category, skills]) => `
+  <div class="sk">
+    <strong>${esc(category)}</strong>
+    <div class="pills">
+      ${skills.map(skill => `<span class="pill">${esc(skill)}</span>`).join("")}
+    </div>
+  </div>
+`).join("");
   $("#langs").innerHTML=T("langsText").split(/[,،]\s*/).filter(Boolean).map(l=>{const m=l.match(/^(.*?)\s*[(（](.*?)[)）]\s*$/);return m?`<li>${esc(m[1])}<span>${esc(m[2])}</span></li>`:`<li>${esc(l)}</li>`}).join("");
   $("#awards").innerHTML=AWARDS.map(a=>`<li>${esc(tr(a))}</li>`).join("");
   $("#cvSide").href=CV_FILE; $$(".cvlink,#cvSide").forEach(b=>{b.href=CV_FILE;b.setAttribute("download","Wissal_Eddalia_CV.pdf")});

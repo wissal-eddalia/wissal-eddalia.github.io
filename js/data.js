@@ -55,6 +55,7 @@ const EXPERIENCE = [
     "Completed the Advanced Geo-AI & Space Technology Program and built ACIETS, Algeria’s first sovereign satellite-based GHG monitoring platform.",
     "As Development Team Leader, designed FastAPI microservices, the PostgreSQL/PostGIS schema and the React/Mapbox frontend.",
     "Fine-tuned STARCOP U-Net for methane plume detection; integrated ANN and Random Forest forecasting.",
+    // "Continued as an active researcher in ASAL's incubator, co-authoring the paper “Physics-Informed Spectral Masking and Deep Sequence Modeling for Operational Crop Water Stress Prediction.” Its abstract has been accepted by the scientific committee of the 7th International Electronic Conference on Applied Sciences (ASEC2026) for online presentation in mid-December 2026, after which the completed paper will be submitted for publication."
     ]},
   {role:"Software Development Intern", org:"Algérie Poste", when:"Dec 2025 – Mar 2026", points:[
     "Building an internal dynamic audit questionnaire platform with AI-powered insights and workflow automation.",
@@ -266,10 +267,27 @@ const PROJECTS = [
 
 /* CERTIFICATES: replace/add yours. "link" = credential URL (or ""). */
 const CERTS = [
-  {name:"Advanced Geo-AI & Space Technology Program", issuer:"Algerian Space Agency (ASAL)", date:"2025–2026", link:""},
-  {name:"Djezzy Ideathon: Winner", issuer:"Djezzy", date:"Dec 2025", link:""},
-  {name:"3rd Place, LASAL/SecAI Hackathon", issuer:"LASAL / SecAI", date:"2024", link:""},
-
+  {name:"Advanced Geo-AI & Space Technology Program", issuer:"Algerian Space Agency (ASAL)", date:"2025–2026", link:"/assets/certificates/asal.pdf"},
+  {name:"Djezzy Ideathon: Winner", issuer:"Djezzy", date:"Dec 2025", link:"/assets/certificates/innovTech.pdf"},
+  {name:"3rd Place, LASAL/SecAI Hackathon", issuer:"LASAL / SecAI", date:"2024", link:"/assets/certificates/H&T.pdf"},
+{
+  name: "UNESCO Youth Hackathon 2026 – Certificate of Participation",
+  issuer: "UNESCO",
+  date: "July 2026",
+  link: "/assets/certificates/UNESCO.pdf"
+},
+{
+  name: "MLOps Concepts – Statement of Accomplishment",
+  issuer: "DataCamp",
+  date: "April 2026",
+  link: "/assets/certificates/MLops.pdf"
+},
+{
+  name: "AgriChallenge 2025 – Certificate of Participation",
+  issuer: "ENSA / ENSIA",
+  date: "June 2025",
+  link: "/assets/certificates/agrichallenge.pdf"
+}
 ];
 
 
@@ -295,6 +313,15 @@ const SKILLS = {
     "Data Mining",
     "Statistical Computing"
   ],
+  "AI Frameworks & Libraries": [
+  "PyTorch",
+  "TensorFlow",
+  "Keras",
+  "Scikit-learn",
+  "Hugging Face",
+  "OpenCV",
+  "XGBoost"
+],
 
   "Data Management": [
     "Database Design",
