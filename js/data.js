@@ -55,7 +55,7 @@ const EXPERIENCE = [
     "Completed the Advanced Geo-AI & Space Technology Program and built ACIETS, Algeria’s first sovereign satellite-based GHG monitoring platform.",
     "As Development Team Leader, designed FastAPI microservices, the PostgreSQL/PostGIS schema and the React/Mapbox frontend.",
     "Fine-tuned STARCOP U-Net for methane plume detection; integrated ANN and Random Forest forecasting.",
-    "Continued as an active researcher in ASAL's incubator, co-authoring the paper “Physics-Informed Spectral Masking and Deep Sequence Modeling for Operational Crop Water Stress Prediction.” Its abstract has been accepted by the scientific committee of the 7th International Electronic Conference on Applied Sciences (ASEC2026) for online presentation in mid-December 2026, after which the completed paper will be submitted for publication."]},
+    ]},
   {role:"Software Development Intern", org:"Algérie Poste", when:"Dec 2025 – Mar 2026", points:[
     "Building an internal dynamic audit questionnaire platform with AI-powered insights and workflow automation.",
     "Architected the questionnaire logic, automated scoring engine and AI-generated audit recommendations."]},
