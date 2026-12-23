@@ -287,6 +287,18 @@ const CERTS = [
   issuer: "ENSA / ENSIA",
   date: "June 2025",
   link: "/assets/certificates/agrichallenge.pdf"
+},
+{
+  name: "ASEC 2026 – Certificate of Recognition (Poster Presenter)",
+  issuer: "MDPI – Applied Sciences",
+  date: "December 2026",
+  link: "/assets/certificates/Wissal Eddalia_Poster Presentation_ASEC2026"
+},
+{
+  name: "ASEC 2026 – Certificate of Participation",
+  issuer: "MDPI – Applied Sciences",
+  date: "December 2026",
+  link: "/assets/certificates/Wissal Eddalia_Event Attendance_ASEC2026"
 }
 ];
 
@@ -312,6 +324,18 @@ const SKILLS = {
     "Reinforcement Learning",
     "Data Mining",
     "Statistical Computing"
+  ],
+  "Generative AI & LLMs": [
+    "Large Language Models (LLMs)",
+    "Generative AI",
+    "Agentic AI",
+    "Retrieval-Augmented Generation (RAG)",
+    "Prompt Engineering",
+    "LLM Fine-Tuning",
+    "AI Agents",
+    "LangChain",
+    "LangGraph",
+    "Hugging Face Transformers"
   ],
   "AI Frameworks & Libraries": [
   "PyTorch",
