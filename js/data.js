@@ -81,7 +81,25 @@ const PROJECTS = [
    desc:"LLM-powered scholarly impact platform. Fine-tuned SPECTER2 on 1.4M papers and defined a Relative Impact Index that normalises citations within peer groups to reduce h-index field bias.",
    method:"Fine-tuned SPECTER2 on 1.4 million papers and defined a Relative Impact Index that normalises citation counts within peer groups.",
    results:"Created a scholarly-impact platform and a peer-group-normalised index designed to reduce the field bias of the h-index."},
- 
+ {
+  year: 2026,
+  slug: "motion-plausibility-profiler",
+  name: "Motion Plausibility Profiler",
+  tags: [
+    "Geo-AI",
+    "Machine Learning",
+    "Anomaly Detection",
+    "Data Quality",
+    "Data Visualization",
+    "Python",
+    "Leaflet",
+    "HCI"
+  ],
+  demo: "",
+  desc: "An interactive geospatial research platform for investigating data quality, motion plausibility and contributor biases in biodiversity observations.",
+  method: "Analyzed 5,202 iNaturalist France bird observations using exploratory data analysis, statistical testing, and eight rule-based, machine learning and hybrid anomaly detectors. Developed linked map and motion-profile visualizations with record-level explanations.",
+  results: "Achieved AP 0.72 for location errors using a speed-based rule and AP 0.49 for timestamp errors using a supervised Random Forest. Conducted a pilot user study comparing map-only and map-plus-profile interfaces."
+},
 {
   year: 2025,
   slug: "ml-data-analysis",
@@ -292,13 +310,13 @@ const CERTS = [
   name: "ASEC 2026 – Certificate of Recognition (Poster Presenter)",
   issuer: "MDPI – Applied Sciences",
   date: "December 2026",
-  link: "/assets/certificates/Wissal Eddalia_Poster Presentation_ASEC2026"
+  link: "/assets/certificates/Wissal Eddalia_Poster Presentation_ASEC2026.png"
 },
 {
   name: "ASEC 2026 – Certificate of Participation",
   issuer: "MDPI – Applied Sciences",
   date: "December 2026",
-  link: "/assets/certificates/Wissal Eddalia_Event Attendance_ASEC2026"
+  link: "/assets/certificates/Wissal Eddalia_Event Attendance_ASEC2026.png"
 }
 ];
 
@@ -323,7 +341,12 @@ const SKILLS = {
     "Time Series Analysis",
     "Reinforcement Learning",
     "Data Mining",
-    "Statistical Computing"
+    "Statistical Computing", 
+    "Anomaly Detection",
+    "Geospatial Data Analysis",
+"Statistical Testing",
+"Data Quality Assessment",
+
   ],
   "Generative AI & LLMs": [
     "Large Language Models (LLMs)",
@@ -344,7 +367,9 @@ const SKILLS = {
   "Scikit-learn",
   "Hugging Face",
   "OpenCV",
-  "XGBoost"
+  "XGBoost",
+  "Leaflet",
+"SVG",
 ],
 
   "Data Management": [

@@ -35,7 +35,9 @@ const RULES = [
   ["words",      /\bnlp\b|natural language|\bllms?\b|transformer|retrieval/],
   ["phones",     /flutter|mobile|ui\/ux/],
   ["waves",      /time.?series|forecast|sarima/],
-  ["neural",     /deep learning|neural|computer vision/]
+  ["neural",     /deep learning|neural|computer vision/],
+  ["birds", /bird|ornithology|motion plausibility|inaturalist/]
+
 ];
 function pick(p) {
   if (Array.isArray(p.scene) && p.scene.length) return p.scene.slice(0, 3);
@@ -370,6 +372,56 @@ L.neural = E => {
       if (u.p >= 1) { act[u.l + 1][u.j] = 1; pulses.splice(k, 1); if (u.l + 2 < sizes.length) pulses.push({ l: u.l + 1, i: u.j, j: Math.floor(R(0, sizes[u.l + 2])), p: 0 }); }
     }
     sizes.forEach((n, l) => { for (let i = 0; i < n; i++) { const [x, y] = P(l, i); act[l][i] *= Math.exp(-1.6 * dt); c.fillStyle = E.c(.12 + .6 * act[l][i]); c.strokeStyle = E.c(.5); c.beginPath(); c.arc(x, y, 8, 0, TAU); c.fill(); c.stroke(); } });
+  };
+};
+/* ---------- birds ---------- */
+
+L.birds = E => {
+  const { w, h } = E;
+
+  const birds = Array.from({ length: 16 }, (_, i) => ({
+    x: Math.random() * w,
+    y: h * 0.15 + Math.random() * h * 0.55,
+    size: 6 + Math.random() * 12,
+    speed: 12 + Math.random() * 20,
+    phase: Math.random() * TAU,
+    flap: 2 + Math.random() * 2
+  }));
+
+  return (t, dt) => {
+    const c = E.ctx;
+
+    birds.forEach(b => {
+      const x = ((b.x + t * b.speed) % (w + 60)) - 30;
+      const y = b.y + Math.sin(t * 0.8 + b.phase) * 12;
+
+      const wing = Math.sin(t * b.flap + b.phase);
+      const s = b.size;
+
+      c.save();
+      c.translate(x, y);
+
+      c.strokeStyle = E.c(0.65);
+      c.lineWidth = 1.5;
+      c.lineCap = "round";
+
+      c.beginPath();
+
+      c.moveTo(-s, -wing * s * 0.5);
+
+      c.quadraticCurveTo(
+        -s * 0.5, -s * 0.6,
+        0, 0
+      );
+
+      c.quadraticCurveTo(
+        s * 0.5, -s * 0.6,
+        s, -wing * s * 0.5
+      );
+
+      c.stroke();
+      c.restore();
+    });
   };
 };
 

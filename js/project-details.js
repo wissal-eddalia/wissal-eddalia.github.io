@@ -160,6 +160,107 @@ const PROJECT_DETAILS = {
     }
   ]
 },
+"motion-plausibility-profiler": {
+  role: "Research & AI Developer",
+  period: "2026",
+
+  sections: [
+    {
+      title: "Overview",
+      text: "Developed an interactive geospatial research platform to investigate motion plausibility, data quality and bias in biodiversity observation datasets."
+    },
+
+    {
+      title: "Research Problem",
+      text: "Geospatial observations can contain location and timestamp errors that produce implausible movement patterns. This project investigates how automated anomaly detection and interactive visualizations can support data quality assessment."
+    },
+
+    {
+      title: "Dataset & Exploratory Analysis",
+      list: [
+        "Analyzed 5,202 iNaturalist France bird observations",
+        "Investigated temporal and contributor biases",
+        "Performed exploratory data analysis and statistical testing",
+        "Analyzed spatial coverage and motion characteristics"
+      ]
+    },
+
+    {
+      title: "Anomaly Detection",
+      list: [
+        "Evaluated eight rule-based, machine learning and hybrid detectors",
+        "Injected location and timestamp errors for controlled evaluation",
+        "Implemented speed-based plausibility rules",
+        "Applied supervised Random Forest classification",
+        "Evaluated detection performance using Average Precision (AP)"
+      ]
+    },
+
+    {
+      title: "Interactive Visualization",
+      list: [
+        "Interactive geospatial mapping using Leaflet",
+        "Linked map and motion-profile visualizations",
+        "Spatial coverage grids and observation filtering",
+        "Record-level explanations of automated anomaly flags",
+        "Interactive SVG-based visualizations"
+      ]
+    },
+
+    {
+      title: "User Study",
+      text: "Developed a counterbalanced user-study prototype comparing map-only and map-plus-profile interfaces.",
+      list: [
+        "Judgment accuracy",
+        "Task completion time",
+        "User confidence",
+        "Conducted a pilot study and refined the interface based on participant feedback"
+      ]
+    },
+
+    {
+      title: "Key Results",
+      metrics: [
+        {
+          value: "5,202",
+          label: "Bird observations analyzed"
+        },
+        {
+          value: "8",
+          label: "Anomaly detectors evaluated"
+        },
+        {
+          value: "0.72",
+          label: "AP for location errors"
+        },
+        {
+          value: "0.49",
+          label: "AP for timestamp errors"
+        }
+      ]
+    },
+
+    {
+      title: "Technologies",
+      list: [
+        "Python",
+        "Scikit-learn",
+        "JavaScript",
+        "Leaflet",
+        "SVG",
+        "Statistical Analysis",
+        "Geospatial Data Visualization"
+      ]
+    }
+  ],
+
+  links: [
+    {
+      label: "Source Code on GitHub",
+      url: "https://github.com/wissal-eddalia/motion-plausibility-profiler"
+    }
+  ]
+},
 
 "ml-data-analysis": {
   role: "Machine Learning Research Team Member",
